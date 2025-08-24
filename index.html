@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link rel="shortcut icon" href="logo.png">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="mobile.css">
+</head>
+<body>
+
+    <header>
+             <span>
+                <img src="logo.png" alt="" width="40">
+                <b>Weather App</b>
+             </span>
+
+             <nav>
+                   <a href=""> <img src="home.png" alt="" width="20"> Home </a>
+                   <a href=""> <img src="about.png" alt="" width="20"> About App</a>
+                   <a href=""> <img src="settings.png" alt="" width="20">Settings </a>
+                   <a href=""> <img src="support.png" alt="" width="20">Support </a>
+                   <a href=""> <img src="donate.png" alt="" width="20">Donate </a>
+                   <a href=""> <img src="contact.png" alt="" width="20">Contact us </a>
+             </nav>
+             <button class="menu-btn"></button>
+    </header>
+    <main>
+        <form class="location-form">
+              <input type="text" placeholder="Location" class="location-input" required>
+              <button>→</button>
+        </form>
+
+        <section class="weather-section">
+            <div class="celcius-container">
+                <img src="cel_icon.png" alt="" width="50">
+                <p><b class="celc-value">--</b><sup>o</sup>C</p>
+            </div>
+            <div class="fareinheit-container">
+                <p><b class="fah-value">--</b><sup>o</sup>F</p>
+                <img src="fah_icon.png" alt="" width="50">
+            </div>
+        </section>
+
+        <section class="weather-details-section">
+
+            <div>
+                  <p><small>location:</small> <b class="location-value">--</b></p>
+                  <p> <small>Humidity:</small> <b class="humidity-value">--</b></p>
+                  <p> <small>Wind:</small> <b class="wind-value">--</b></p>
+                  <p> <small>Weather Condition:</small> <b class="condition-value">--</b></p>
+            </div>
+
+        </section>
+
+    </main>
+    <footer>
+          <p>
+              &copy; Copyright <span class="year"></span>. All rights reserved. Powered by Codeprof Academy.
+          </p>
+    </footer>
+    
+
+    <script src="app.js"></script>
+</body>
+</html>
